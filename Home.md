@@ -9,6 +9,15 @@ It allows you to:
 - Test immutable images locally
 - Run a stack on any orchestration tool with the same provisioning logic used for local runs
 
+### How to contribute
+To avoid any problem on master, we are implementing git-flow. To contribute, follow this:
+
+- Fork this repository
+- Make your changes
+- Test your changes
+- Open a pull request to develop
+
+
 ### External References
 
 - [BeeCon presentation](https://www.youtube.com/watch?v=-L1CjPA2R6E)
