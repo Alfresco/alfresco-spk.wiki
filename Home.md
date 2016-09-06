@@ -10,7 +10,8 @@ It allows you to:
 - Run a stack on any orchestration tool with the same provisioning logic used for local runs
 
 ### How to contribute
-To avoid any problem on master, we are implementing git-flow. To contribute, follow this:
+To avoid any problem on master, we are implementing git-flow.
+To contribute, follow this:
 
 - Fork this repository
 - Make your changes
