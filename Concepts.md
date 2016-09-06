@@ -17,4 +17,4 @@ cookbooks_url = "https://artifacts.alfresco.com/nexus/service/local/repositories
 run_list = ["alfresco::default"]
 ```
 
-Single-instance stacks - such as [Alfresco Community Allinone](https://github.com/Alfresco/alfresco-spk/tree/master/stacks/community-allinone.vagrant.rb) - are simpler to start with; if you're looking for multi-machine configurations, check [Alfresco Enterprise Clustered](stacks/enterprise-clustered.vagrant.rb)
+Single-instance stacks - such as [Alfresco Community Allinone](https://github.com/Alfresco/alfresco-spk/tree/master/stacks/community-allinone.vagrant.rb) - are simpler to start with; if you're looking for multi-machine configurations, check [Alfresco Enterprise Clustered](https://github.com/Alfresco/alfresco-spk/tree/master/stacks/enterprise-clustered.vagrant.rb)
