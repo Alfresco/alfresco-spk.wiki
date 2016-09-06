@@ -1,6 +1,7 @@
 ### The Instance template
 
-An Instance Template is a JSON file that includes all information to build an immutable image; it contains: 
+An Instance Template is a JSON file that includes all information to build an immutable image; 
+It contains: 
  - chef-alfresco configuration, using Chef attributes syntax; it also includes the list of recipes to invoke (run_list)
  - vagrant-packer configuration, using Packer syntax
 
@@ -13,7 +14,7 @@ In every [stack example](https://github.com/Alfresco/alfresco-spk/tree/master/st
 instance_template_path = "../instance-templates/community-allinone.json"
 
 # chef-alfresco binary
-cookbooks_url = "https://artifacts.alfresco.com/nexus/service/local/repositories/releases/content/org/alfresco/devops/chef-alfresco/0.6.20/chef-alfresco-0.6.20.tar.gz"
+cookbooks_url = "https://artifacts.alfresco.com/nexus/service/local/repositories/releases/content/org/alfresco/devops/chef-alfresco/0.6.20/chef-alfresco-0.7.1.tar.gz"
 
 # chef-alfresco recipes to invoke
 run_list = ["alfresco::default"]
