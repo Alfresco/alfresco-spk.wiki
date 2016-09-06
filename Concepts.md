@@ -5,7 +5,7 @@ An Instance Template is a JSON file that includes all information to build an im
 Alfresco SPK provides a list of pre-defined instance-templates that are used by the sample stacks.
 
 ### Stack definitions
-In every [stack example](stack-examples) you will find the following items:
+In every [stack example](https://github.com/Alfresco/alfresco-spk/tree/master/stacks) you will find the following items:
 ```
 # Where the instance template is located
 instance_template_path = "../instance-templates/community-allinone.json"
@@ -17,4 +17,4 @@ cookbooks_url = "https://artifacts.alfresco.com/nexus/service/local/repositories
 run_list = ["alfresco::default"]
 ```
 
-Single-instance stacks - such as [Alfresco Community Allinone](stacks/community-allinone.vagrant.rb) - are simpler to start with; if you're looking for multi-machine configurations, check [Alfresco Enterprise Clustered](stacks/enterprise-clustered.vagrant.rb)
+Single-instance stacks - such as [Alfresco Community Allinone](https://github.com/Alfresco/alfresco-spk/tree/master/stacks/community-allinone.vagrant.rb) - are simpler to start with; if you're looking for multi-machine configurations, check [Alfresco Enterprise Clustered](stacks/enterprise-clustered.vagrant.rb)
