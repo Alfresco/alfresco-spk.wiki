@@ -5,7 +5,7 @@ git clone https://github.com/Alfresco/alfresco-spk.git
 cd alfresco-spk/stacks/community-allinone
 vagrant up
 ```
-Browse [stacks](stacks) folder and change `VAGRANT_VAGRANTFILE` to test the stack of your choice; to customize it, read more about `Stack definitions` below.
+Browse [stacks](https://github.com/Alfresco/alfresco-spk/tree/master/stacks) folder and change `VAGRANT_VAGRANTFILE` to test the stack of your choice; to customize it, read more about `Stack definitions` below.
 
 ## Build an Image
 ```
